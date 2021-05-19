@@ -20,7 +20,7 @@ For more information about using AWS STS and AWS SDKs that can help with your im
 
 3. Check that your access token has not expired. Access tokens expire one hour after it is issued and must be renewed before sending it with requests to SP API (if expired).
 
-**If you have performed these troubleshooting steps and the issue persists, please open a case with Amazon Support for further troubleshooting. Include these details in your support case:
+**If you have performed these troubleshooting steps and the issue persists, please open a case with Amazon Support for further troubleshooting.** Include these details in your support case:
 
 * Application ID
 * Request ID with timestamp
