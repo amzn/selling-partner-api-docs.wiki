@@ -1,6 +1,7 @@
 ## Welcome to the Selling Partner (SP) API Docs wiki!
 
+Selling Partner API resources are segmented into two main categories: API models (and client libraries) and API documentation. The [Selling Partner API Models repository](https://github.com/amzn/selling-partner-api-models) (repo) is dedicated to the API models and client libraries. The [Selling Partner API Docs repo](https://github.com/amzn/selling-partner-api-docs) is focused on documentation; including API references, use case guides, technical guides, and general guides. 
 
-#### Selling Partner API for Vendors
+### Frequently Asked Questions (FAQs)
 
-[Frequently Asked Questions (FAQs) for SP API for Vendors](https://github.com/amzn/selling-partner-api-docs/wiki/FAQs-for-Selling-Partner-API-for-Vendors)
+[SP API for Vendors - General FAQs](https://github.com/amzn/selling-partner-api-docs/wiki/FAQs-for-Selling-Partner-API-for-Vendors)
