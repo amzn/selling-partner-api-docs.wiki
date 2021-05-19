@@ -5,4 +5,5 @@ Selling Partner API resources are segmented into two main categories: API models
 ### Frequently Asked Questions (FAQs)
 
 [SP API for Vendors - General FAQs](https://github.com/amzn/selling-partner-api-docs/wiki/FAQs-for-Selling-Partner-API-for-Vendors)
+
 [SP API for Vendors - Error FAQs](https://github.com/amzn/selling-partner-api-docs/wiki/SP-API-for-Vendors---Error-FAQs)
