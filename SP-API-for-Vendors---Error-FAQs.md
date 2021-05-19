@@ -9,8 +9,8 @@ If you are missing the role you need to access the API, navigate to your **Devel
 
 2. Next, verify your IAM ARN added to the application. The IAM ARN added should be the one the IAM policy was attached to during [step 3](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#step-3-create-an-iam-policy) in the registration process. 
 
-  * If IAM ARN is IAM Role, ensure the IAM policy is attached to the *role*. 
-  * If IAM ARN is IAM User, ensure the IAM policy is attached to the *user* and there is not IAM Role created.
+  * If IAM ARN is IAM Role, ensure the IAM policy is attached to the **role**. 
+  * If IAM ARN is IAM User, ensure the IAM policy is attached to the **user** and there is not IAM Role created.
 
 **Note**: If the IAM ARN added to the application is IAM Role, you must use AWS STS to request temporary credentials and a session token that must be added to your request with the LWA Access Token. 
 
