@@ -24,3 +24,19 @@ The steps for a private application to integrate with SP-API are not too differe
 **Note**: In [Step 4. Implement an authorization workflow](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/migration-guide/selling-partner-api-migration-guide.md#step-4-implement-an-authorization-workflow), you'll use the **Self authorization** workflow mentioned in the [Selling Partner API Developer Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/migration-guide/selling-partner-api-migration-guide.md#step-4-implement-an-authorization-workflow). 
 
 </details>
+
+<details>
+  <summary>Is Amazon MWS going away? If so, when?</summary>
+
+Yes, over time the legacy Amazon MWS sections will be deprecated and you will need to migrate to SP-API to continue service. Amazon has chosen a phased deprecation for Amazon MWS, and we will notify you when we deprecate sections of Amazon MWS and give you time and resources to help with migration. 
+</details>
+
+<details>
+ <summary>Is it mandatory to migrate from Amazon MWS to SP-API?</summary>
+
+You are only required to migrate to SP-API if your integration supports a use case that has been (or is about to be) deprecated in Amazon MWS. 
+
+The first phase of Amazon MWS deprecation began April 6, 2021, for Orders, Reports, and MFN sections for all public applications authorized by selling partners in the Marketplace Appstore. You must migrate by September 30, 2021 to prevent business disruption.
+
+If you do not support these use cases, no action is required at this time.
+</details>
