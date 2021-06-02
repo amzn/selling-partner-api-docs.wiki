@@ -135,7 +135,7 @@ Yes, a list of third-party developers is available in the Vendor Central documen
 <details>
  <summary>Can Vendor API be integrated through EDI?</summary>
 
-No, Vendor API is built on the Selling Partner API (SP-API) and the registration process and integration is described in the [Selling Partner Developer Guide for Vendors](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/developer-guide/SellingPartnerApiDeveloperGuideForVendors.md#what-is-the-selling-partner-api).
+No, Vendor API is built on the Selling Partner API (SP-API) and the registration process and integration is described in the [Selling Partner Developer Guide for Vendors](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#what-is-the-selling-partner-api).
 
 </details>
 
