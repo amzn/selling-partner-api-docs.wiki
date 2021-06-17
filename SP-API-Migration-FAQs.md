@@ -40,3 +40,27 @@ The first phase of Amazon MWS deprecation began April 6, 2021, for Orders, Repor
 
 If you do not support these use cases, no action is required at this time.
 </details>
+
+<details>
+  <summary>What does "support for Amazon MWS Orders, Reports, and Merchant Fulfillment Network (MFN) sections will be discontinued" mean?</summary>
+  
+Discontinuing support means that API calls *from public applications* using the **specified sections** of Amazon MWS will not be successful after September 30th, 2021. 
+
+Calls to all other Amazon MWS sections (operations and paths) will continue to be successful on and after September 30, 2021, as they are today.
+
+Private applications can continue to successfully call the specified sections after September 30th, 2021 and are not required to migrate at this time.
+</details>
+
+<details>
+  <summary>Can I use the reports_2021-06-30 or the feeds_2021-06-30 models for my migration? Is the new version of Reports API or Feeds API available in production?</summary>
+
+The reports_2021-06-30 and the feeds_2021-06-30 API References are previews. They are not yet available to use in applications. 
+
+These preview models are provided to help you plan your migration activity. These versions will be released this summer and do not require client-side encryption for reports or feeds. 
+</details>
+
+<details>
+  <summary>My Seller Account has been deactivated. How can I proceed with migration?</summary>
+  
+ Please contact Seller Central Support to request your account be re-activated at [Get Support](https://sellercentral.amazon.com/help/hub/support/INTENT_CTI_ReinstateYourAccount). 
+</details>
