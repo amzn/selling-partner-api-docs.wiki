@@ -64,3 +64,16 @@ These preview models are provided to help you plan your migration activity. Thes
   
  Please contact Seller Central Support to request your account be re-activated at [Get Support](https://sellercentral.amazon.com/help/hub/support/INTENT_CTI_ReinstateYourAccount). 
 </details>
+
+<details>
+  <summary>Are there any additional resources available for Chinese developers?</summary>
+
+Yes! From now through September 30, 2021, Amazon Web Services (AWS) China will provide free one-to-one consultation for customers who speak Chinese and are interested in migrating their app integration to SP-API. Our technical experts will help tailor a migration solution suitable for your business development. 
+
+You can also get a $200 credit once you sign up for an AWS account: [http://s.v-event.cn/v8/114](http://s.v-event.cn/v8/114)
+
+To request support from AWS China, please visit the SP-API migration solution website and fill out the contact form:
+[https://aws.amazon.com/cn/campaigns/sp-api-contact-us/](https://aws.amazon.com/cn/campaigns/sp-api-contact-us/)
+
+For more information, you can call the AWS China support team at: +86 1010 0866
+</details>
