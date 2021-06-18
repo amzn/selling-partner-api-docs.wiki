@@ -1,3 +1,10 @@
+<details> 
+  <summary>Do I need a Professional Selling Account to register as a Selling Partner API developer?</summary>
+
+Yes, only Professional Selling Accounts can register to develop or integrate with Selling Partner API. Individual accounts are not eligible. You can upgrade your account to a professional plan at any time. You can view your selling plan type and the marketplace information under “Your Services” in Account info at [https://sellercentral.amazon.com//hz/sc/account-information](https://sellercentral.amazon.com//hz/sc/account-information).
+</details>
+
+
 <details>
   <summary>Why  am I receiving "Credential should be scoped to a valid region"?</summary>
 The AWS region you have added to the credentials scope while calculating the signature match with the region matches with endpoint you are sending the request to.
