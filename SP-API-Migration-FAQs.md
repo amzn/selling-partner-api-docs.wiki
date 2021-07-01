@@ -17,7 +17,7 @@ Yes, Amazon MWS operations will continue to work with a hybrid app. Even after w
 <details>
   <summary>I am a Selling Partner with a private Amazon MWS application used only by my organization, and want to integrate with SP-API. How do I do this?</summary>
 
-Please note, the Migration notice is currently directed to third-party developers with public Amazon MWS or SP-API applications. Selling Partners with private applications are not required to make these updates by September 30th, 2021. However you can still take action to integrate at this time if you chose to.
+Please note, the Migration notice is currently directed to third-party developers with public Amazon MWS or SP-API applications. Selling Partners with private applications are not required to make these updates by July 31, 2022. However you can still take action to integrate at this time if you chose to.
 
 The steps for a private application to integrate with SP-API are not too different from the guidance provided for third-party applications. Follow the same steps provided in the [Amazon MWS to Selling Partner API Migration Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/migration-guide/selling-partner-api-migration-guide.md), excluding Steps 6 and 7.
 
@@ -36,7 +36,7 @@ Yes, over time the legacy Amazon MWS sections will be deprecated and you will ne
 
 You are only required to migrate to SP-API if your integration supports a use case that has been (or is about to be) deprecated in Amazon MWS. 
 
-The first phase of Amazon MWS deprecation began April 6, 2021, for Orders, Reports, and MFN sections for all public applications authorized by selling partners in the Marketplace Appstore. You must migrate by September 30, 2021 to prevent business disruption.
+The first phase of Amazon MWS deprecation began April 6, 2021, for Orders, Reports, and MFN sections for all public applications authorized by selling partners in the Marketplace Appstore. You must migrate by July 31, 2022 to prevent business disruption.
 
 If you do not support these use cases, no action is required at this time.
 </details>
@@ -44,11 +44,11 @@ If you do not support these use cases, no action is required at this time.
 <details>
   <summary>What does "support for Amazon MWS Orders, Reports, and Merchant Fulfillment Network (MFN) sections will be discontinued" mean?</summary>
   
-Discontinuing support means that API calls *from public applications* using the **specified sections** of Amazon MWS will not be successful after September 30th, 2021. 
+Discontinuing support means that API calls *from public applications* using the **specified sections** of Amazon MWS will not be successful after July 31, 2022. 
 
-Calls to all other Amazon MWS sections (operations and paths) will continue to be successful on and after September 30, 2021, as they are today.
+Calls to all other Amazon MWS sections (operations and paths) will continue to be successful on and after July 31, 2022, as they are today.
 
-Private applications can continue to successfully call the specified sections after September 30th, 2021 and are not required to migrate at this time.
+Private applications can continue to successfully call the specified sections after July 31, 2022 and are not required to migrate at this time.
 </details>
 
 <details>
