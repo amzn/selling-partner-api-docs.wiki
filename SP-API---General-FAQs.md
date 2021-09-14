@@ -125,7 +125,7 @@ If you are receiving 500 Internal Server Error, please check that **Content-Type
 </details>
 
 <details>
-  <summary>Why is the **Confirm** button not working when I test the Authorization Workflow?</summary>
+  <summary>Why is the Confirm button not working when I test the Authorization Workflow?</summary>
 
-For the Authorization workflow to work correctly (in both the Appstore and Website workflows), the SP-API application must include both the OAuth Login URI and Redirect URI details. Failure to add information for either of these fields results in **Confirm** button not working.
+For the Authorization workflow to work correctly (in both the Appstore and Website workflows), the SP-API application must include both the OAuth Login URI and Redirect URI details. Failure to add information for either of these fields results in Confirm button not working.
 </details>
