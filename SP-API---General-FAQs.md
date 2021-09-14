@@ -123,3 +123,9 @@ When your app is configured with multiple redirect URIs, pass the redirect URI t
   
 If you are receiving 500 Internal Server Error, please check that **Content-Type header** is set to ```application/x-www-form-urlencoded``` and the request parameters are added to the body and not as query parameters. 
 </details>
+
+<details>
+  <summary>Why is the **Confirm** button not working when I test the Authorization Workflow?</summary>
+
+For the Authorization workflow to work correctly (in both the Appstore and Website workflows), the SP-API application must include both the OAuth Login URI and Redirect URI details. Failure to add information for either of these fields results in **Confirm** button not working.
+</details>
