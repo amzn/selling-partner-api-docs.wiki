@@ -54,9 +54,9 @@ Private applications can continue to successfully call the specified sections af
 <details>
   <summary>Can I use the reports_2021-06-30 or the feeds_2021-06-30 models for my migration? Is the new version of Reports API or Feeds API available in production?</summary>
 
-The reports_2021-06-30 and the feeds_2021-06-30 API References are previews. They are not yet available to use in applications. 
+The reports_2021-06-30 and the feeds_2021-06-30 APIs are available to use in applications. 
 
-These preview models are provided to help you plan your migration activity. These versions will be released this summer and do not require client-side encryption for reports or feeds. 
+See the [Reports API Reference v2021-06-30](https://github.com/amzn/selling-partner-api-docs/blob/main/references/reports-api/reports_2021-06-30.md) / [Reports API Use Case Guide v2021-06-30](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/use-case-guides/reports-api-use-case-guide/reports-api-use-case-guide_2021-06-30.md) or the [Feeds API Reference v2021-06-30](https://github.com/amzn/selling-partner-api-docs/blob/main/references/feeds-api/feeds_2021-06-30.md) / [Feeds API Use Case Guide v2021-06-30](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/use-case-guides/feeds-api-use-case-guide/feeds-api-use-case-guide_2021-06-30.md) for more information. 
 </details>
 
 <details>
