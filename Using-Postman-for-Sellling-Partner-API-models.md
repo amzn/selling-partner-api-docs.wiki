@@ -5,7 +5,7 @@
 1. Click **Raw** and then right-click and select **Save As**.
 1. Open Postman and import your saved .json file.
 
-[![Importing video thumbnail](https://m.media-amazon.com/images/G/01/spapi/ImportModelPostman_TM.png)]https://m.media-amazon.com/images/G/01/spapi/ImportModeltoPostmanCollection.mp4 "Import a model into Postman video")
+[![Importing video thumbnail](https://m.media-amazon.com/images/G/01/spapi/ImportModelPostman_TM.png)](https://m.media-amazon.com/images/G/01/spapi/ImportModeltoPostmanCollection.mp4 "Import a model into Postman video")
 
 ***
 ## Generate an LWA Access Token using Postman
