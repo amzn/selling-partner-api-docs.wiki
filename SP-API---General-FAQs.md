@@ -1,24 +1,27 @@
+### Do I need a Professional Selling Account to register as a Selling Partner API developer?
 <details> 
-  <summary>Do I need a Professional Selling Account to register as a Selling Partner API developer?</summary>
+  <summary> Select to expand the answer.</summary>
 
 Yes, only Professional Selling Accounts can register to develop or integrate with Selling Partner API. Individual accounts are not eligible. You can upgrade your account to a professional plan at any time. You can view your selling plan type and the marketplace information under “Your Services” in Account info at [https://sellercentral.amazon.com//hz/sc/account-information](https://sellercentral.amazon.com//hz/sc/account-information).
 </details>
 
-
+### Why  am I receiving "Credential should be scoped to a valid region"?
 <details>
-  <summary>Why  am I receiving "Credential should be scoped to a valid region"?</summary>
+  <summary>Select to expand the answer.</summary>
 The AWS region you have added to the credentials scope while calculating the signature match with the region matches with endpoint you are sending the request to.
 
-Please review the AWS Regions and Endpoints at [https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#selling-partner-api-endpoints](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#selling-partner-api-endpoints).
+Please review the [SP-API Endpoints](https://developer-docs.amazon.com/sp-api/docs/sp-api-endpoints).
 </details>
 
+### Why am I receiving "The  security token included in the request is invalid"?
 <details>
-  <summary>Why am I receiving "The  security token included in the request is invalid"?</summary>
+  <summary>Select to expand the answer.</summary>
 Verify that the AWS access key and secret key pair you are using in the request are the one associated with IAM entity that you added to your application. If you are using IAM Role, you need to make a request to AWS STS to request temporary AWS keys and use those for the request.
 </details>
 
+### Why am I getting Unauthorized - Access Denied error (403 error code) for my API request after completing registration successfully?
 <details>
-  <summary>Why am I getting Unauthorized - Access Denied error (403 error code) for my API request after completing registration successfully?</summary>
+  <summary>Select to expand the answer.</summary>
   
 If you are getting an Access Denied error for your API request, please refer to these troubleshooting tips:
 
@@ -49,14 +52,16 @@ If the error persists, please log a support case with Amazon to further troubles
 
 </details>
 
+### Do I need to have a professional selling account to use Sandbox endpoint?
 <details>
-  <summary>Do I need to have a professional selling account to use Sandbox endpoint?</summary>
+  <summary>Select to expand the answer.</summary>
   
 Yes, Making sandbox calls to the SP API is identical to making production calls except you direct the calls to the SP API sandbox endpoints. Calling the sandbox endpoints returns static, mocked responses for all Selling Partner APIs.  Sandbox endpoint allows you to test your applications without affecting production data or triggering real-world events.
 </details>
 
+### Why am I not able to make successful call to Authorizations API or why getAuthorizationCode returns No MWS authorization found?
 <details>
-  <summary>Why am I not able to make successful call to Authorizations API or why getAuthorizationCode returns No MWS authorization found?</summary>
+  <summary>Select to expand the answer.</summary>
   
 This error is returned if you are making a request to Authorizations API using either a SP API application or a hybrid application that has not been published yet. Please note these prerequisites for making a valid request for Authorizations API:
 
@@ -67,39 +72,44 @@ This error is returned if you are making a request to Authorizations API using e
 
 </details>
 
+### Why am I getting “Error Code: MD1000” when I initiate OAuth workflow?
 <details>
-  <summary>Why am I getting “Error Code: MD1000” when I initiate OAuth workflow?</summary>
+  <summary>Select to expand the answer.</summary>
   
 If you have a SP API application that is not published but the OAuth workflow points to Production workflow, this error is returned. To resolve, please confirm the application is in Draft stage. If so, add version=beta parameter to OAuth Authorization URI constructed. Once the application is published, this parameter can be removed.
 </details>
 
+### Why am I getting “MD9999” or still seeing MWS authorization page instead of SP API consent page when I initiate OAuth workflow?
 <details>
-  <summary>Why am I getting “MD9999” or still seeing MWS authorization page instead of SP API consent page when I initiate OAuth workflow?</summary>
+  <summary>Select to expand the answer.</summary>
   
 Check if your application is missing Login URI and Redirect URI. You can update Login URI and Redirect URI by editing the app. Navigate to **Apps & Services** > **Develop App's** and choose **Edit App** for the app you are using to view the App registration form and update the Login URI and Redirect URI details.
 </details>
 
+### Why am I getting “Developer ID not associated with App ID” error on using Authorization API?
 <details>
-  <summary>Why am I getting “Developer ID not associated with App ID” error on using Authorization API?</summary>
+  <summary>Select to expand the answer.</summary>
   
 An internal flag needs to be enabled for the published app for successful requests to the Authorization API. If you are receiving this error, please create a support case with us and provide your application ID information.
 </details>
 
+### Can I change the IAM ARN once the SP API app has been created or when I have converted MWS to Hybrid app?
 <details>
-  <summary>Can I change the IAM ARN once the SP API app has been created or when I have converted MWS to Hybrid app?</summary>
+  <summary>Select to expand the answer.</summary>
   
 No, you cannot change the IAM ARN after saving the SP API application. Please ensure the IAM ARN is for the IAM entity to which the IAM policy is attached. Incorrect ARN associations can lead to Access Denied errors when making SP API requests.
 </details>
 
-
+### Why is the MWS auth token not returned with spapi_oauth_code during oauth workflow process for a hybrid application?
 <details>
-  <summary>Why is the MWS auth token not returned with spapi_oauth_code during oauth workflow process for a hybrid application?</summary>
+  <summary>Select to expand the answer.</summary>
   
 For a self-authorization use case (i.e. authorizing your own seller account using OAuth workflow process), no MWS Auth Token is returned.
 </details>
 
+### What are the Login and Redirect URI values to be added in OAuth information when I am registering my app?
 <details>
-  <summary>What are the Login and Redirect URI values to be added in OAuth information when I am registering my app?</summary>
+  <summary>Select to expand the answer.</summary>
   
 The **OAuth Login URI** defines the login page of your website during authorization. This URI is shown after a seller consents to authorize your application.
 
@@ -108,29 +118,36 @@ The **OAuth Redirect URI** is used to redirect the browser to your application a
 **Note**: OAuth Redirect URI does not support localhost: URIs. You must specify both the OAuth Login URI and the OAuth Redirect URI to successfully save them to your App registration.
 </details>
 
+### How do I use multiple redirect URIs?
 <details>
-    <summary>How do I use multiple redirect URIs?</summary>
-    
-When a selling partner signs into your website \( [Step 3 in the Marketplace Appstore authorization workflow](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#marketplace-appstore-authorization-workflow) \), your application loads the Amazon callback URI into the browser and adds the redirect URI, the amazon_state parameter, and the state parameter.
+    <summary>Select to expand the answer.</summary>
+
+When a selling partner signs into your website ([Step 3 in the Marketplace Appstore authorization workflow](https://developer-docs.amazon.com/sp-api/docs/amazon-seller-central-partner-network-authorization-workflow#step-3-the-selling-partner-signs-into-your-website)), your application loads the Amazon callback URI into the browser and adds the redirect URI, the amazon_state parameter, and the state parameter.
 
 To use multiple redirect URIs for your app, you must add the OAuth Redirect URIs when you register your app. Note that both the OAuth Login URI and the OAuth Redirect URI(s) values must be specified to successfully save them to your app registration. OAuth Redirect URI does not accept localhost: URIs. 
 
 When your app is configured with multiple redirect URIs, pass the redirect URI that you want to use as a query parameter in Step 3. If you do not include the ```redirect_uri``` parameter, the default is the first OAuth Redirect URI you specified when you registered your application. 
 </details>
 
+### Why am I getting 500 error when I make a request to get LWA Access Token in Postman?
 <details>
-  <summary>Why am I getting 500 error when I make a request to get LWA Access Token in Postman?</summary>
+  <summary>Select to expand the answer.</summary>
   
 If you are receiving 500 Internal Server Error, please check that **Content-Type header** is set to ```application/x-www-form-urlencoded``` and the request parameters are added to the body and not as query parameters. 
 </details>
 
+### Why is the Confirm button not working when I test the Authorization Workflow?
 <details>
-  <summary>Why is the Confirm button not working when I test the Authorization Workflow?</summary>
+  <summary>Select to expand the answer.</summary>
 
 For the Authorization workflow to work correctly (in both the Appstore and Website workflows), the SP-API application must include both the OAuth Login URI and Redirect URI details. Failure to add information for either of these fields results in Confirm button not working.
 </details>
 
+### When will the refresh token expire?
+
 <details>
-<summary>When will the refresh token expire?</summary>
+  <summary>Select to expand the answer.</summary>
+
 The refresh token expires after one year. This is identical to MWS token expiration.
 </details>
+
