@@ -122,7 +122,7 @@ Yes, a list of third-party developers is available in the Vendor Central documen
 
 </details>
 
-### an Vendor API be integrated through EDI?
+### Can Vendor API be integrated through EDI?
 <details>
  <summary>Select to expand the answer.</summary>
 
