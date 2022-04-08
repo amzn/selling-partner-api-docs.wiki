@@ -1,13 +1,14 @@
+### Why am I getting an "403: Unauthorized - Access Denied" error for my API request after completing registration successfully?
 <details>
-  <summary>Why am I getting an "403: Unauthorized - Access Denied" error for my API request after completing registration successfully?</summary>
+  <summary>Select to view the answer.</summary>
 
 Use these troubleshooting steps for "Access Denied" errors:
 
-1. Check the API operation you are calling and verify your application has access to that API. To verify role permissions, navigate to **Integration** > **API Integration** and click **Edit App** to view the **App registration** form. The check boxes selected in the **Roles** section will tell you what role you have added to your application. 
+1. Check the API operation you are calling and verify your application has access to that API. To verify role permissions, navigate to **Integration** > **API Integration** and select **Edit App** to view the **App registration** form. The check boxes selected in the **Roles** section will tell you what role you have added to your application. 
 
 If you are missing the role you need to access the API, navigate to your **Developer Profile** page to request access to the role. Note that Direct Fulfillment requires a restricted role and you may need to re-submit your Developer Profile to request access to it. After the role is added, re-authorize your application (i.e. Generate a new Login with Amazon (LWA) Refresh token to make valid API calls). 
 
-2. Next, verify your IAM ARN added to the application. The IAM ARN added should be the one the IAM policy was attached to during [step 3](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#step-3-create-an-iam-policy) in the registration process. 
+2. Next, verify your IAM ARN added to the application. The IAM ARN added should be the one the IAM policy was attached to during [step 3](https://developer-docs.amazon.com/sp-api/docs/creating-and-configuring-iam-policies-and-entities#step-3-create-an-iam-policy) in the registration process. 
 
   * If IAM ARN is IAM Role, ensure the IAM policy is attached to the **role**. 
   * If IAM ARN is IAM User, ensure the IAM policy is attached to the **user** and there is not an IAM Role created.
@@ -28,27 +29,30 @@ For more information about using AWS STS and AWS SDKs that can help with your im
 * Error response received
 </details>
 
+### Why am I getting a 500 error when making a request to a sandbox endpoint?
 <details>
-  <summary>Why am I getting a 500 error when making a request to a sandbox endpoint?</summary>
+  <summary>Select to view the answer.</summary>
 The SP API sandbox works like many mocking frameworks; it uses pattern matching to return a specified response when the specified parameters are present. A developer receives a response defined in the x-amazon-spds-sandbox-behaviors object when they send a request that matches the specified parameters.
 
 If the request sent to the sandbox endpoint does not match the parameter values in the x-amazon-spds-sandbox-behaviors object, you will receive a "500 Internal Server Error" in the response. You must send the request with the exact values specified in the model. 
 
 If the API requires any parameters that are not specified in the x-amazon-spds-sandbox-behaviors object, the sandbox provides the response regardless of the parameter values in the request, as long as the request is valid.
 
-To learn more about making a sandbox call to SP API, see [The Selling Partner API sandbox](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#the-selling-partner-api-sandbox) section of the [Selling Partner API Developer Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#selling-partner-api-developer-guide).
+To learn more about making a sandbox call to SP API, see [The Selling Partner API sandbox](https://developer-docs.amazon.com/sp-api/docs/the-selling-partner-api-sandbox) section of the [Selling Partner API Developer Guide](https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api).
 </details>
 
+### Is there a way to access postman collections with examples directly from Vendor Central? Do I need to open a case to request access to them?
 <details>
-  <summary>Is there a way to access postman collections with examples directly from Vendor Central? Do I need to open a case to request access to them?</summary>
+  <summary>Select to view the answer.</summary>
 
 You must open a support case to request postman collections today. We are working to make them available soon in Vendor Central for download.
 </details>
 
+### Can I test using production data before going live?
 <details>
-  <summary>Can I test using production data before going live?</summary>
+  <summary>Select to view the answer.</summary>
 
 Testing is not available with vendors' production data right now. Vendors can test in the sandbox environment using mock request and responses. Sandbox testing performs syntax and semantic validation but does not perform business validation.
 
-To learn more about making a sandbox call to SP API, see [The Selling Partner API sandbox](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#the-selling-partner-api-sandbox) section of the [Selling Partner API Developer Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/developer-guide/SellingPartnerApiDeveloperGuide.md#selling-partner-api-developer-guide).
+To learn more about making a sandbox call to SP API, see [The Selling Partner API sandbox](https://developer-docs.amazon.com/sp-api/docs/the-selling-partner-api-sandbox) topic.
 </details>
