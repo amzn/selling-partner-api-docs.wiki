@@ -129,3 +129,10 @@ If you are receiving 500 Internal Server Error, please check that **Content-Type
 
 For the Authorization workflow to work correctly (in both the Appstore and Website workflows), the SP-API application must include both the OAuth Login URI and Redirect URI details. Failure to add information for either of these fields results in Confirm button not working.
 </details>
+
+### When will the refresh token expire?
+
+<details>
+<summary>When will the refresh token expire?</summary>
+The refresh token expires after one year. This is identical to MWS token expiration.
+</details>
