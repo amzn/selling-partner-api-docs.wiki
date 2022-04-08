@@ -26,7 +26,7 @@ If you are getting an Access Denied error for your API request, please refer to 
 
 2. Check the seller account that you are making request to is in the same region as the endpoint you are using in the request. Please note that application is global but not that Seller accounts.
 
-3.  Check the API operation you are making a request to and verify if your application has access to that API. To verify role permissions, navigate to **Apps & Services** > **Develop App's** and click the **Edit App** button for the app you are using to view the App registration form. The check boxes selected will tell you what role you have added to your application.
+3.  Check the API operation you are making a request to and verify if your application has access to that API. To verify role permissions, navigate to **Apps & Services** > **Develop App's** and choose the **Edit App** button for the app you are using to view the App registration form. The check boxes selected will tell you what role you have added to your application.
 
 * If you are missing the role you need for the API access, navigate to Developer Profile to ensure you requested access to that role. Please note that for restricted roles you may need to re-submit your Developer Profile for access to it. Once the role is added, re-authorize your application i.e. Generate a new LWA Refresh token to make valid API calls.  
 
@@ -76,7 +76,7 @@ If you have a SP API application that is not published but the OAuth workflow po
 <details>
   <summary>Why am I getting “MD9999” or still seeing MWS authorization page instead of SP API consent page when I initiate OAuth workflow?</summary>
   
-Check if your application is missing Login URI and Redirect URI. You can update Login URI and Redirect URI by editing the app. Navigate to **Apps & Services** > **Develop App's** and click **Edit App** for the app you are using to view the App registration form and update the Login URI and Redirect URI details.
+Check if your application is missing Login URI and Redirect URI. You can update Login URI and Redirect URI by editing the app. Navigate to **Apps & Services** > **Develop App's** and choose **Edit App** for the app you are using to view the App registration form and update the Login URI and Redirect URI details.
 </details>
 
 <details>
