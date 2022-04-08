@@ -1,5 +1,6 @@
+### I am getting a “Processing” message for the Transactions API Call, what can I do?
 <details> 
-  <summary>I am getting a “Processing” message for the Transactions API Call, what can I do?</summary>
+  <summary>Select to expand the answer.</summary>
 
 The transaction status will be supported for following API operations:
  * Acknowledge Order
@@ -15,8 +16,9 @@ For Shipping Label Requests, if the transaction is failed with a reason code lik
 
 </details>
 
+### I am getting an error message for the “Submit Invoices” operation call, what can I do?
 <details> 
-  <summary>I am getting an error message for the “Submit Invoices” operation call, what can I do?</summary>
+  <summary>Select to expand the answer.</summary>
 
 The operation parameters must be filled out correctly. Consider these points when filling out the parameters to make the API call:
 
@@ -34,49 +36,57 @@ If one of these parameters are missing or filled out incorrectly, this will lead
 
 </details>
 
+### Can a vendor increase the original quantity submitted in the purchase order using the Order Acknowledgment API?
 <details> 
-  <summary>Can a vendor increase the original quantity submitted in the purchase order using the Order Acknowledgment API?</summary>
+  <summary>Select to expand the answer.</summary>
 
 No, Amazon does not allow the vendor to send a higher quantity in the acknowledgment than what was submitted in the purchase order.
 </details>
 
+### Is it a requirement to send an order acknowledgment for each purchase order?
 <details> 
-  <summary>Is it a requirement to send an order acknowledgment for each purchase order?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Yes, in order to update the status of an order in the Amazon system correctly, Amazon requires PO confirmation using the API or Vendor Central. If you are unable to meet our order acknowledgement requirements using the API, you must confirm your POs using Vendor Central. Please contact your Amazon business representative if you do not have a Vendor Central account.
 </details>
 
+### Is it a requirement to provide every PO line item in the corresponding order acknowledgment?
 <details> 
-  <summary>Is it a requirement to provide every PO line item in the corresponding order acknowledgment?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Yes, so Amazon can update the order status correctly.
 </details>
 
+### How should invalid items or details on an order be reported using the order acknowledgment?
 <details> 
-  <summary>How should invalid items or details on an order be reported using the order acknowledgment?</summary>
+  <summary>Select to expand the answer.</summary>
 
-Do not process or ship an item that arrived with an invalid item number on the order. Please return the invalid item number on the acknowledgment and acknowledge it with the codes provided in the [Vendor Direct Fulfillment APIs User Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/use-case-guides/vendor-direct-fulfillment-apis-use-case-guide/vendor-direct-fulfillment-apis-use-case-guide.md#vendor-direct-fulfillment-apis-use-case-guide).  
+Do not process or ship an item that arrived with an invalid item number on the order. Please return the invalid item number on the acknowledgment and acknowledge it with the codes provided in the [Vendor Direct Fulfillment APIs User Guide](https://developer-docs.amazon.com/sp-api/docs/vendor-direct-fulfillment-apis-use-case-guide).  
 </details>
 
+### Do I need to return the same product identifier in the acknowledgment that I received in the orders transaction?
 <details> 
-  <summary>Do I need to return the same product identifier in the acknowledgment that I received in the orders transaction?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Acknowledgments must return exactly the same product identifier that were sent in the purchase order.
 </details>
 
+### Is it required to provide an acknowledgement code for all line items regardless of status?
 <details> 
-  <summary>Is it required to provide an acknowledgement code for all line items regardless of status?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Yes, it is required so we can correctly update the status of the order. If the acknowledgment code is omitted, the acknowledgment will be rejected in our EDI system.
 </details>
 
+### What is the policy on partial shipments? How should partial shipments be reported when submitting an order acknowledgment?
 <details> 
-  <summary>What is the policy on partial shipments? How should partial shipments be reported when submitting an order acknowledgment?</summary>
+  <summary>Select to expand the answer.</summary>
 Partial shipments are not allowed. Vendors need to either confirm or reject the full order.
 </details>
 
+### I am having issues submitting shipment confirmations, what can I do?
 <details> 
-  <summary>I am having issues submitting shipment confirmations, what can I do?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Vendors can verify the status of their shipment confirmations via **Vendor Central > Orders > Direct Fulfillment Orders** or using the Direct-fulfillment Transaction Status API. Allow the system up to 10 min to see the status once submitted.
 
@@ -92,32 +102,37 @@ Here are some common errors a vendor might face when submitting this API call:
 
 </details>
 
+### What kind of labels are available to download?
 <details> 
-  <summary>What kind of labels are available to download?</summary>
+  <summary>Select to expand the answer.</summary>
 
 **ZPL** and **PNG** labels should be requested only on the day when the orders are due for shipping.
 </details>
 
+### Are packing slips required for all orders?
 <details> 
-  <summary>Are packing slips required for all orders?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Packing slip is required only if it is a Business to Business [B2B] order or a gift order. “isPslipRequired” field from the Order message must be read and if it is true, Packing slip is required for that order.
 </details>
 
+### What kind of customer invoices are available to download?
 <details> 
-  <summary>What kind of customer invoices are available to download?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Customer invoice is a PDF file which is encoded in binary64 string format. All purchases orders for IN region should have a customer invoice created which should be sent with the shipment.
 </details>
 
+### Can the package/items data be omitted from Shipping label request?
 <details> 
-  <summary>Can the package/items data be omitted from Shipping label request?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Yes, Shipping lables can be requested by providing only the minimal 3 fields, order id, vendor code [SellingParty] and warehouse code [shipFromParty]. Amazon will get the information about items from catalogue in this order and create a shipping label. If there is custom information like multi box scenario, then the package loop is mandatory to request labels so they are created as per dimensions provided.
 </details>
 
+### Shipping labels are not available when making the GET call?
 <details> 
-  <summary>Shipping labels are not available when making the GET call?</summary>
+  <summary>Select to expand the answer.</summary>
 
 Shipping labels must be created first by making a POST call with the information about the order. Only if that request succeeds, a label will be available in the back end to request via the GET call. Make sure the POST call is made first, the status is checked via the transaction status API before trying to download a label via GET call. 
 </details>
